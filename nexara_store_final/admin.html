@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - Nexara</title><link rel="stylesheet" href="styles.css"></head>
+<body class="gaming">
+  <header class="nav small"><div class="brand"><img src="logo.jpg" class="logo"></div><nav class="menu"><a href="index.html">Home</a><a href="products.html">Produk</a></nav></header>
+  <main class="container small">
+    <h2>Admin Panel</h2>
+    <div id="adminNotice" class="card"></div>
+    <form id="productForm" class="card">
+      <label>Nama Produk</label><input id="p_name" required>
+      <label>Jenis (fruit/gamepass/joki)</label><input id="p_type" required>
+      <label>Harga (Rp)</label><input id="p_price" type="number" required>
+      <label>Stok</label><input id="p_stock" type="number" required>
+      <label>Gambar</label><input id="p_image" type="file" accept="image/*">
+      <label>Deskripsi</label><textarea id="p_desc"></textarea>
+      <div style="display:flex;gap:8px;margin-top:8px"><button id="addProductBtn" class="btn">Tambah</button><button id="clearProducts" type="button" class="btn secondary">Hapus Semua (demo)</button></div>
+    </form>
+    <h3>Produk Tersimpan</h3>
+    <div id="adminProducts" class="grid"></div>
+  </main>
+<script src="app.js"></script>
+</body>
+</html>

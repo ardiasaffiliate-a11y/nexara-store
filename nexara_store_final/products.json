@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "title": "Leopard",
+    "type": "fruit",
+    "price": 2900000,
+    "stock": 5,
+    "image": "logo.jpg",
+    "description": "Buah Leopard permanent untuk Blox Fruits."
+  },
+  {
+    "id": "p2",
+    "title": "Dough",
+    "type": "fruit",
+    "price": 1200000,
+    "stock": 1200,
+    "image": "logo.jpg",
+    "description": "Buah Dough powerful."
+  },
+  {
+    "id": "p3",
+    "title": "Kitsune",
+    "type": "fruit",
+    "price": 5000000,
+    "stock": 2,
+    "image": "logo.jpg",
+    "description": "Buah Kitsune langka."
+  },
+  {
+    "id": "p4",
+    "title": "Gamepass 2x EXP",
+    "type": "gamepass",
+    "price": 25000,
+    "stock": 50,
+    "image": "logo.jpg",
+    "description": "Gamepass memberikan 2x EXP."
+  },
+  {
+    "id": "p5",
+    "title": "Joki Leveling 1-80",
+    "type": "joki",
+    "price": 150000,
+    "stock": 10,
+    "image": "logo.jpg",
+    "description": "Layanan joki leveling. Mohon tidak login selama joki berlangsung."
+  }
+]
